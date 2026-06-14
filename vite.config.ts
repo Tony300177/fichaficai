@@ -25,6 +25,7 @@ export default defineConfig({
     port: 5175,
     strictPort: true,
     cors: true,
+    allowedHosts: ['.onrender.com', 'fichaficai.onrender.com'],
     proxy: {
       '/api': {
         target: 'http://localhost:5174',
